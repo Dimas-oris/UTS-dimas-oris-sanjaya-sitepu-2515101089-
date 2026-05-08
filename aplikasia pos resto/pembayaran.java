@@ -1,0 +1,3 @@
+interface pembayaran {
+    void prosesPembayaran(); 
+}
